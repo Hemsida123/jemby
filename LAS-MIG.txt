@@ -1,0 +1,69 @@
+JEMBY – ny webbplats, 4 december 2026
+
+INNEHÅLL
+Startsida, produktkatalog, 9 kategorier och 75 separata produktsidor.
+Om JEMBY, kundbilder, specialbeställningar, frakt/betalning och kontakt.
+Sökning, filtrering, prissortering, bildförstoring och mobilmeny.
+Samtliga bilder och typsnitt levereras lokalt; inget byggsteg krävs.
+
+LADDA UPP
+Packa upp och ladda upp ALLT innehåll, inte bara index.html.
+Behåll mappstrukturen. assets, styles.css, script.js och undersidorna behövs.
+GitHub Pages: lägg filerna i vald publiceringsmapp och aktivera Pages.
+Webbhotell: lägg innehållet i public_html. Startsidan heter index.html.
+Ingen inloggning, databas eller betalningslösning ingår.
+
+KONTAKT
+Telefon: 076-109 74 98
+Mejl: jemby@live.se
+Formuläret skapar ett mejlutkast i besökarens egen mejlapp.
+Besökaren granskar, lägger till eventuella bilagor och skickar där.
+Formuläret skickar INTE automatiskt ett mejl och ingen leverans påstås.
+En alternativ länk öppnar kontaktformuläret på JEMBYs nuvarande webbplats.
+Om denna version ersätter den nuvarande webbplatsen på jemby.se måste
+länken till det tidigare formuläret tas bort eller ersättas med en
+fungerande formulärtjänst. Returlänken /shop/returns måste också bevaras
+hos befintlig leverantör eller ersättas med en egen fungerande returrutin.
+
+PRISER OCH PRODUKTER
+Produktinformation hämtad från jemby.se och kontrollerad 2026-12-04.
+Priser inkluderar moms; målning och frakt tillkommer enligt källan.
+Staketens låga pris gäller en stolpe, inte en hel staketsektion.
+Sektionspriser finns på respektive produktsida.
+Jenny behöver godkänna aktuella priser, bilder och leveransvillkor före
+skarp lansering. Inga påhittade kundomdömen eller betyg har lagts till.
+Kundbilderna är hämtade från företagets eget galleri.
+
+SEO
+Unika titlar och metabeskrivningar på innehållssidorna.
+Strukturerad företags-, produkt- och brödsmuledata samt sitemap och robots.
+Huvuddelen av originalets sid- och produktadresser är bevarade.
+Canonical och sitemap är förberedda för https://www.jemby.se/.
+En förhandsvisning bör inte indexeras som en konkurrerande webbplats.
+Vid domänbyte: ändra canonical, og:url, strukturerad data, sitemap och robots.
+Kontrollera gamla indexerade adresser i Search Console före domänbytet.
+/hem och /vara-stugor/forrad har statiska vidarevisningssidor. Vid skarp
+migrering bör dessa göras till serverbaserade 301-omdirigeringar.
+Ingen Google-position garanteras; Search Console och Analytics är inte anslutna.
+
+KONTROLLERAT
+Alla 92 innehållssidor svarar lokalt utan fel. Alla lokala filreferenser
+finns, JSON-data är läsbar och sidtitlar/metabeskrivningar är unika.
+Meny, produktsökning, filter, sortering, fler-knapp, bildvisning och
+mejlutkast har testats utan att skicka riktiga mejl.
+Representativa sidtyper kontrollerade i 320, 390, 768 och 1440 px.
+Alla 75 produktsidor även kontrollerade i 320 och 390 px utan sidledsscroll.
+Ingen livebeställning eller betalning har genomförts.
+
+BILDKVALITET
+Originalbilder från JEMBY med responsiva WebP-versioner. Bilderna har
+inte AI-genererats eller förstärkts med påhittade produktdetaljer.
+Äldre kundbilder har den upplösning som finns på originalwebbplatsen.
+Logotypens yttre svarta bakgrund har frilagts; emblemet är bevarat.
+
+UPPDATERING
+En produkt finns i shop/product/<produktnamn>/index.html.
+Pris visas också i katalogen, kategorin och eventuella relaterade produktkort.
+Uppdatera alla dessa ställen när ett pris ändras, inklusive strukturerad data.
+Det fullständiga arbetsprojektet innehåller en generator och en gemensam
+produktfil för samordnade framtida ändringar.
